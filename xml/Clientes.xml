@@ -1,0 +1,142 @@
+<Transfer>
+  <Logon>
+    <UserName>YOUR_SAP_USER</UserName>
+    <Password>YOUR_SAP_PASSWORD</Password>
+    <Company>YOUR_COMPANY_DB</Company>
+    <Server>NDB@YOUR_SERVER:30013</Server>
+    <UserAuthentication>False</UserAuthentication>
+    <Language />
+    <LicenseServer></LicenseServer>
+    <ChooseDB>False</ChooseDB>
+    <DBType>9</DBType>
+    <DBUser></DBUser>
+    <SybasePort />
+    <DBPassword></DBPassword>
+  </Logon>
+  <ObjectCode>oBusinessPartners</ObjectCode>
+  <FileExtractor>
+    <Extorlogin>
+      <ExID />
+      <ExPW />
+      <ExDSN />
+    </Extorlogin>
+    <FilesTypes>2</FilesTypes>
+    <Files>
+      <BusinessPartners>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\Clientes\Datos_Cliente.txt</BusinessPartners>
+      <BPAddresses>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\Clientes\Direcciones_Cliente.txt</BPAddresses>
+    </Files>
+  </FileExtractor>
+  <Map>
+    <Fields>
+      <BusinessPartners>
+        <SourceFields>
+          <RecordKey />
+          <CardCode />
+          <FederalTaxID />
+          <U_BPCO_Address />
+          <FreeText />
+          <MailAddress />
+          <MailCity />
+          <CardName />
+          <Cellular />
+          <Phone1 />
+          <Phone2 />
+          <VatLiable />
+          <SubjectToWithholdingTax />
+          <DebitorAccount />
+          <DownPaymentInterimAccount />
+          <CardType />
+          <Currency />
+          <PartialDelivery />
+          <U_BPCO_City />
+          <U_BPCO_TP />
+          <U_DocFormEnt />
+          <U_BPCO_RTC />
+          <U_BPCO_TDC />
+          <U_BPCO_Nombre />
+          <U_BPCO_1Apellido />
+          <U_BPCO_2Apellido />
+          <U_addInFaElectronica_email_contacto_FE />
+          <U_CSS_CCO_AUDP />
+          <U_Celular />
+          <ProjectCode />
+          <GroupCode />
+          <U_BPCO_CS />
+          <U_FechaNac />
+          <U_Genero />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <CardCode>CardCode</CardCode>
+          <FederalTaxID>FederalTaxID</FederalTaxID>
+          <U_BPCO_Address>U_BPCO_Address</U_BPCO_Address>
+          <FreeText>FreeText</FreeText>
+          <MailAddress>MailAddress</MailAddress>
+          <MailCity>MailCity</MailCity>
+          <CardName>CardName</CardName>
+          <Cellular>Cellular</Cellular>
+          <Phone1>Phone1</Phone1>
+          <Phone2>Phone2</Phone2>
+          <VatLiable>VatLiable</VatLiable>
+          <SubjectToWithholdingTax>SubjectToWithholdingTax</SubjectToWithholdingTax>
+          <DebitorAccount>DebitorAccount</DebitorAccount>
+          <DownPaymentInterimAccount>DownPaymentInterimAccount</DownPaymentInterimAccount>
+          <CardType>CardType</CardType>
+          <Currency>Currency</Currency>
+          <PartialDelivery>PartialDelivery</PartialDelivery>
+          <U_BPCO_City>U_BPCO_City</U_BPCO_City>
+          <U_BPCO_TP>U_BPCO_TP</U_BPCO_TP>
+          <U_DocFormEnt>U_DocFormEnt</U_DocFormEnt>
+          <U_BPCO_RTC>U_BPCO_RTC</U_BPCO_RTC>
+          <U_BPCO_TDC>U_BPCO_TDC</U_BPCO_TDC>
+          <U_BPCO_Nombre>U_BPCO_Nombre</U_BPCO_Nombre>
+          <U_BPCO_1Apellido>U_BPCO_1Apellido</U_BPCO_1Apellido>
+          <U_BPCO_2Apellido>U_BPCO_2Apellido</U_BPCO_2Apellido>
+          <U_addInFaElectronica_email_contacto_FE>U_addInFaElectronica_email_contacto_FE</U_addInFaElectronica_email_contacto_FE>
+          <U_CSS_CCO_AUDP>U_CSS_CCO_AUDP</U_CSS_CCO_AUDP>
+          <U_Celular>U_Celular</U_Celular>
+          <ProjectCode>ProjectCode</ProjectCode>
+          <GroupCode>GroupCode</GroupCode>
+          <U_BPCO_CS>U_BPCO_CS</U_BPCO_CS>
+          <U_FechaNac>U_FechaNac</U_FechaNac>
+          <U_Genero>U_Genero</U_Genero>
+        </TargetFields>
+      </BusinessPartners>
+      <BPAddresses>
+        <SourceFields>
+          <RecordKey />
+          <ParentKey />
+          <LineNum />
+          <AddressName />
+          <Street />
+          <City />
+          <Country />
+          <AddressType />
+          <U_Municipio />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <LineNum>LineNum</LineNum>
+          <AddressName>AddressName</AddressName>
+          <Street>Street</Street>
+          <City>City</City>
+          <Country>Country</Country>
+          <AddressType>AddressType</AddressType>
+          <U_Municipio>U_Municipio</U_Municipio>
+        </TargetFields>
+      </BPAddresses>
+    </Fields>
+  </Map>
+  <Run>
+    <Import>1</Import>
+    <Rollback>False</Rollback>
+    <MaxError>1000</MaxError>
+    <Update>1</Update>
+    <TestRun>0</TestRun>
+    <AddAllItems>Checked</AddAllItems>
+    <LineData>0</LineData>
+    <DataType>1</DataType>
+    <MultiThread>False</MultiThread>
+    <ThreadNum>4</ThreadNum>
+  </Run>
+</Transfer>

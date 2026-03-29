@@ -1,0 +1,3 @@
+Code	U_TV_FormaPago	U_TV_ClaseTarjeta	U_TV_Autorizacion	U_TV_ValorPago
+Code	U_TV_FormaPago	U_TV_ClaseTarjeta	U_TV_Autorizacion	U_TV_ValorPago
+10000001	Efectivo		 	150000

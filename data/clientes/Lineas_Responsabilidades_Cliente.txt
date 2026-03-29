@@ -1,0 +1,3 @@
+ParentKey	LineNum	U_codeResFis	U_descResFis
+ParentKey	LineNum	U_codeResFis	U_descResFis
+10000001		R-99-PN	No responsable PN

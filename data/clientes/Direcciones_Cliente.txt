@@ -1,0 +1,3 @@
+ParentKey	LineNum	AddressName	Street	City	Country	AddressType	U_Municipio
+ParentKey	LineNum	AddressName	Street	City	Country	AddressType	U_Municipio
+C00000001		Principal	CALLE 1 # 2-3	BOGOTA	CO	 bo_BillTo	11001

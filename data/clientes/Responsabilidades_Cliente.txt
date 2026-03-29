@@ -1,0 +1,3 @@
+DocNum	U_CardCode	U_CardName
+DocNum	U_CardCode	U_CardName
+10000001	C00000001	NOMBRE EJEMPLO

@@ -1,0 +1,75 @@
+<Transfer>
+  <Logon>
+    <UserName>YOUR_SAP_USER</UserName>
+    <Password>YOUR_SAP_PASSWORD</Password>
+    <Company>YOUR_COMPANY_DB</Company>
+    <Server>NDB@YOUR_SERVER:30013</Server>
+    <UserAuthentication>False</UserAuthentication>
+    <Language />
+    <LicenseServer></LicenseServer>
+    <ChooseDB>False</ChooseDB>
+    <DBType>9</DBType>
+    <DBUser></DBUser>
+    <SybasePort />
+    <DBPassword></DBPassword>
+  </Logon>
+  <ObjectCode>UDO_FE_RES_FIS_SN</ObjectCode>
+  <FileExtractor>
+    <Extorlogin>
+      <ExID />
+      <ExPW />
+      <ExDSN />
+    </Extorlogin>
+    <FilesTypes>2</FilesTypes>
+    <Files>
+      <OK1_FE_RES_FIS_SN>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\Clientes\Responsabilidades_Cliente.txt</OK1_FE_RES_FIS_SN>
+      <OK1_FE_RES_FIS_SN_L>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\Clientes\Lineas_Responsabilidades_Cliente.txt</OK1_FE_RES_FIS_SN_L>
+    </Files>
+  </FileExtractor>
+  <Map>
+    <Fields>
+      <OK1_FE_RES_FIS_SN>
+        <SourceFields>
+          <RecordKey />
+          <DocNum />
+          <U_CardCode />
+          <U_CardName />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <DocNum>DocNum</DocNum>
+          <U_CardCode>U_CardCode</U_CardCode>
+          <U_CardName>U_CardName</U_CardName>
+        </TargetFields>
+      </OK1_FE_RES_FIS_SN>
+      <OK1_FE_RES_FIS_SN_L>
+        <SourceFields>
+          <RecordKey />
+          <ParentKey />
+          <LineNum />
+          <U_codeResFis />
+          <U_descResFis />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <ParentKey>ParentKey</ParentKey>
+          <LineNum>LineNum</LineNum>
+          <U_codeResFis>U_codeResFis</U_codeResFis>
+          <U_descResFis>U_descResFis</U_descResFis>
+        </TargetFields>
+      </OK1_FE_RES_FIS_SN_L>
+    </Fields>
+  </Map>
+  <Run>
+    <Import>1</Import>
+    <Rollback>False</Rollback>
+    <MaxError>1000</MaxError>
+    <Update>1</Update>
+    <TestRun>0</TestRun>
+    <AddAllItems>Checked</AddAllItems>
+    <LineData>0</LineData>
+    <DataType>1</DataType>
+    <MultiThread>False</MultiThread>
+    <ThreadNum>4</ThreadNum>
+  </Run>
+</Transfer>

@@ -1,0 +1,3 @@
+Code	Name	U_TV_IdFactura	U_TV_Guia
+Code	Name	U_TV_IdFactura	U_TV_Guia
+10000001	10000001	9900001	NACIONAL

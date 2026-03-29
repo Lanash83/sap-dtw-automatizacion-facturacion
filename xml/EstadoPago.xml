@@ -1,0 +1,79 @@
+<Transfer>
+  <Logon>
+    <UserName>YOUR_SAP_USER</UserName>
+    <Password>YOUR_SAP_PASSWORD</Password>
+    <Company>YOUR_COMPANY_DB</Company>
+    <Server>NDB@YOUR_SERVER:30013</Server>
+    <UserAuthentication>False</UserAuthentication>
+    <Language />
+    <LicenseServer></LicenseServer>
+    <ChooseDB>False</ChooseDB>
+    <DBType>9</DBType>
+    <DBUser></DBUser>
+    <SybasePort />
+    <DBPassword></DBPassword>
+  </Logon>
+  <ObjectCode>UDO_TV_PROK</ObjectCode>
+  <FileExtractor>
+    <Extorlogin>
+      <ExID />
+      <ExPW />
+      <ExDSN />
+    </Extorlogin>
+    <FilesTypes>2</FilesTypes>
+    <Files>
+      <TV_PROKOMPRA>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\EstadoPago\ESTADO.txt</TV_PROKOMPRA>
+      <TV_PROKOMPRAP>C:\Users\Public\Documents\SAP\YOUR_COMPANY_DB\EstadoPago\PAGO.txt</TV_PROKOMPRAP>
+    </Files>
+  </FileExtractor>
+  <Map>
+    <Fields>
+      <TV_PROKOMPRA>
+        <SourceFields>
+          <RecordKey />
+          <Code />
+          <Name />
+          <U_TV_IdFactura />
+          <U_TV_Guia />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <Code>Code</Code>
+          <n>Name</n>
+          <U_TV_IdFactura>U_TV_IdFactura</U_TV_IdFactura>
+          <U_TV_Guia>U_TV_Guia</U_TV_Guia>
+        </TargetFields>
+      </TV_PROKOMPRA>
+      <TV_PROKOMPRAP>
+        <SourceFields>
+          <RecordKey />
+          <Code />
+          <U_TV_FormaPago />
+          <U_TV_ClaseTarjeta />
+          <U_TV_Autorizacion />
+          <U_TV_ValorPago />
+        </SourceFields>
+        <TargetFields>
+          <RecordKey>RecordKey</RecordKey>
+          <Code>Code</Code>
+          <U_TV_FormaPago>U_TV_FormaPago</U_TV_FormaPago>
+          <U_TV_ClaseTarjeta>U_TV_ClaseTarjeta</U_TV_ClaseTarjeta>
+          <U_TV_Autorizacion>U_TV_Autorizacion</U_TV_Autorizacion>
+          <U_TV_ValorPago>U_TV_ValorPago</U_TV_ValorPago>
+        </TargetFields>
+      </TV_PROKOMPRAP>
+    </Fields>
+  </Map>
+  <Run>
+    <Import>1</Import>
+    <Rollback>False</Rollback>
+    <MaxError>1000</MaxError>
+    <Update>0</Update>
+    <TestRun>0</TestRun>
+    <AddAllItems>Checked</AddAllItems>
+    <LineData>0</LineData>
+    <DataType>1</DataType>
+    <MultiThread>False</MultiThread>
+    <ThreadNum>4</ThreadNum>
+  </Run>
+</Transfer>
